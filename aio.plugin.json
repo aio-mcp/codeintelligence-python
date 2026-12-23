@@ -1,0 +1,54 @@
+{
+  "id": "aio.code-intelligence.python",
+  "name": "AIO Code Intelligence — Python",
+  "version": "1.0.0",
+  "description": "Python language support and engineering skills for AIO Code Intelligence: syntax rules, grammar, symbols, edits, project inspection, structured diagnostics and focused Python engineering guidance.",
+  "publisher": "aio-plugins",
+  "sdkVersion": "1.0.0",
+  "entryAssembly": "AioMcp.Plugins.CodeIntelligence.Python.dll",
+  "entryType": "AioMcp.Plugins.CodeIntelligence.Python.PythonPlugin",
+  "dependencies": [
+    {
+      "id": "aio.code-intelligence",
+      "version": ">=1.1.0",
+      "optional": false
+    }
+  ],
+  "permissions": [
+    "FileSystemRead",
+    "ProcessExecution"
+  ],
+  "contributions": {
+    "categories": [
+      "software.python-engineering"
+    ],
+    "capabilities": [
+      "codeintelligence.python.project.inspect",
+      "codeintelligence.python.diagnostics"
+    ],
+    "skills": [
+      "python-engineering",
+      "python-solid",
+      "python-dry",
+      "python-kiss",
+      "python-yagni",
+      "python-architecture",
+      "python-project-structure",
+      "python-api-design",
+      "python-language-and-types",
+      "python-collections-and-iterators",
+      "python-errors-and-resources",
+      "python-async",
+      "python-concurrency",
+      "python-dependency-management",
+      "python-testing",
+      "python-performance",
+      "python-memory-management",
+      "python-static-analysis",
+      "python-code-quality",
+      "python-security",
+      "python-build-and-ci",
+      "python-technical-debt"
+    ]
+  }
+}
