@@ -28,7 +28,7 @@ The Python module is a global AIO MCP plugin. Install it once and use it from ev
 ```bash
 dotnet tool install --global AIO.Core
 
-aio-mcp install nuget:AioMcp.Plugins.CodeIntelligence@1.1.0 --grant --trust
+aio-mcp install nuget:AioMcp.Plugins.CodeIntelligence@1.2.0 --grant --trust
 aio-mcp install nuget:AioMcp.Plugins.CodeIntelligence.Python@1.0.0 --grant --trust
 ```
 

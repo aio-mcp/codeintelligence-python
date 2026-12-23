@@ -22,7 +22,7 @@ Update an existing installation with `dotnet tool update --global AIO.Core`.
 ## 2. Install the plugins globally
 
 ```bash
-aio-mcp install nuget:AioMcp.Plugins.CodeIntelligence@1.1.0 --grant --trust
+aio-mcp install nuget:AioMcp.Plugins.CodeIntelligence@1.2.0 --grant --trust
 aio-mcp install nuget:AioMcp.Plugins.CodeIntelligence.Python@1.0.0 --grant --trust
 ```
 
@@ -73,7 +73,7 @@ Check installed plugin status with `get_platform_status` or inspect diagnostics 
 |---|---|
 | .NET SDK / runtime | .NET 10 |
 | AIO MCP CLI | `aio-mcp` (`AIO.Core`) with NuGet plugin source support |
-| AIO Code Intelligence plugin | `aio.code-intelligence` `1.1.0` or later |
+| AIO Code Intelligence plugin | `aio.code-intelligence` `1.2.0` or later |
 | Python interpreter (for diagnostics and end-to-end tests) | Python 3 on `PATH` (`python3` / `python`) |
 | Ruff (optional diagnostics) | `ruff` in the project virtualenv or `PATH` |
 | Supported file extensions | `.py`, `.pyi`, `.pyw` |
